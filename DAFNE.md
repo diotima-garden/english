@@ -1,6 +1,5 @@
 ---
 format: 0
-requires: []
 ---
 
 # english — English grove
